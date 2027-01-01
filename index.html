@@ -194,15 +194,15 @@ menuToggle.addEventListener("click",()=>{const open=mainNav.classList.toggle("op
 mainNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{mainNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.textContent="☰";}));
 
 const zayrayaColours=[
-{name:"Blush Pink",body:"#e9aeb7",dark:"#b96f82",lid:"#d98d9b"},
-{name:"Luxury Purple",body:"#b9a4e7",dark:"#8068b4",lid:"#a48bd6"},
-{name:"Charcoal Black",body:"#24272b",dark:"#111418",lid:"#1a1d21"},
-{name:"Soft Blue",body:"#a9cbe6",dark:"#648eaf",lid:"#8bb5d5"},
-{name:"Ivory",body:"#e9e1ce",dark:"#b9aa8c",lid:"#d9cfb8"},
-{name:"Soft Mint",body:"#a9d5bf",dark:"#6da98c",lid:"#8fc6a9"}
+{name:"Blush Pink",asin:"B0HWTGCY3J",body:"#e9aeb7",dark:"#b96f82",lid:"#d98d9b"},
+{name:"Luxury Purple",asin:"B0HWSHDH3P",body:"#b9a4e7",dark:"#8068b4",lid:"#a48bd6"},
+{name:"Charcoal Black",asin:"B0HWT91HLW",body:"#24272b",dark:"#111418",lid:"#1a1d21"},
+{name:"Soft Blue",asin:"B0HWT9GGN6",body:"#a9cbe6",dark:"#648eaf",lid:"#8bb5d5"},
+{name:"Ivory",asin:"B0HQ9PM4XL",body:"#e9e1ce",dark:"#b9aa8c",lid:"#d9cfb8"},
+{name:"Soft Mint",asin:"B0HWTC2XPX",body:"#a9d5bf",dark:"#6da98c",lid:"#8fc6a9"}
 ];
 function tumblerSvg(c,i){return '<svg viewBox="0 0 220 260" role="img" aria-label="'+c.name+' ZAYRAYA 40oz tumbler"><defs><linearGradient id="cup'+i+'" x1="0" y1="0" x2="1" y2="0"><stop stop-color="'+c.dark+'"/><stop offset=".23" stop-color="'+c.body+'"/><stop offset=".72" stop-color="'+c.body+'"/><stop offset="1" stop-color="'+c.dark+'"/></linearGradient><linearGradient id="steel'+i+'" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#aeb5b6"/><stop offset="1" stop-color="#f6f5f0"/></linearGradient></defs><ellipse cx="103" cy="244" rx="69" ry="8" fill="#172d36" opacity=".12"/><path d="M151 83h20c18 0 26 12 26 27v50c0 16-10 24-25 24h-17v-15h14c8 0 12-4 12-12v-43c0-9-4-14-13-14h-17Z" fill="'+c.body+'" stroke="'+c.dark+'" stroke-width="5"/><path d="M57 73h97l-4 137c-.5 16-10 25-25 25H85c-15 0-24-9-25-25Z" fill="url(#cup'+i+')" stroke="'+c.dark+'" stroke-width="2"/><path d="M57 73h97l-1 13H58Z" fill="url(#steel'+i+')" stroke="#8c9698" stroke-width="1.5"/><rect x="55" y="48" width="101" height="27" rx="8" fill="#d8dddc" stroke="#8d9697" stroke-width="2"/><rect x="61" y="42" width="89" height="12" rx="5" fill="'+c.lid+'" stroke="'+c.dark+'" stroke-width="1.5"/><rect x="94" y="22" width="25" height="25" rx="6" fill="'+c.lid+'" stroke="'+c.dark+'" stroke-width="1.5"/><rect x="100" y="4" width="13" height="25" rx="5" fill="#e5e7e5" stroke="#8d9697" stroke-width="1.5"/><path d="M71 105h68" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M75 131h61" stroke="'+c.dark+'" stroke-opacity=".3"/><path d="M90 150q12-13 24 0q-12 13-24 0Z" fill="none" stroke="'+c.dark+'" stroke-width="2"/><text x="108" y="172" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="1.2" fill="'+(i===2?'#f3eee4':'#29383b')+'">ZAYRAYA</text><text x="108" y="184" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.4" letter-spacing=".7" fill="'+(i===2?'#e9e1ce':'#3d4b4d')+'">TIMELESS · REFINED · YOURS</text><path d="M77 215h60" stroke="'+c.dark+'" stroke-opacity=".3" stroke-width="1"/></svg>'}
-document.getElementById("zayrayaGrid").innerHTML=zayrayaColours.map((c,i)=>'<article class="zayraya-product"><div class="zayraya-art">'+tumblerSvg(c,i)+'</div><h3>'+c.name+'</h3><p><span class="zayraya-color-dot" style="background:'+c.body+'"></span>40oz stainless steel tumbler</p></article>').join("");
+document.getElementById("zayrayaGrid").innerHTML=zayrayaColours.map((c,i)=>'<article class="zayraya-product"><div class="zayraya-art">'+tumblerSvg(c,i)+'</div><h3>'+c.name+'</h3><p><span class="zayraya-color-dot" style="background:'+c.body+'"></span>40oz stainless steel tumbler</p><a class="btn btn-gold" href="https://www.amazon.com/dp/'+c.asin+'" target="_blank" rel="noopener noreferrer" aria-label="View ZAYRAYA '+c.name+' on Amazon">View on Amazon ↗</a></article>').join("");
 
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
