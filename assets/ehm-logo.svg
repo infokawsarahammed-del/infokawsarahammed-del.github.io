@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" role="img" aria-labelledby="title desc">
-<title id="title">EHM — Eurasian Hoopoe Mart</title><desc id="desc">A gold hoopoe bird and globe emblem beside the EHM wordmark.</desc>
-<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8D3A1"/><stop offset="1" stop-color="#B88B49"/></linearGradient></defs>
-<g transform="translate(8 9)">
-<circle cx="67" cy="67" r="58" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
-<path d="M30 91C39 75 46 57 60 48c10-7 23-7 31 0 8 7 10 17 6 25-4 9-15 14-26 12l-16 13 3-18c-12 1-20 5-28 11Z" fill="#D5B477"/>
-<path d="M57 47C48 35 49 22 57 12c4 11 10 16 13 25 4-12 12-19 23-22-2 14-7 25-18 34" fill="#C69D5E" stroke="#102631" stroke-width="2" stroke-linejoin="round"/>
-<path d="M69 57c14-5 25 1 32 12-13 0-21 4-28 12-7-8-14-12-26-12 5-7 12-11 22-12Z" fill="#102631"/>
-<path d="M58 69l12 4-10 7 13 3-16 7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-<path d="M91 53l28-10-24 17" fill="#102631"/>
-<path d="M48 100l-8 11m35-14 4 13" stroke="#B88B49" stroke-width="3" stroke-linecap="round"/>
-<path d="M18 72h98M67 10v114" stroke="#C6A76B" stroke-opacity=".18"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" role="img" aria-labelledby="t d">
+<title id="t">EHM — Eurasian Hoopoe Mart</title><desc id="d">Premium navy and gold EHM wordmark with a stylized hoopoe bird and gold orbit.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ead6a7"/><stop offset=".55" stop-color="#c6a05b"/><stop offset="1" stop-color="#98713b"/></linearGradient></defs>
+<g transform="translate(18 4)">
+<path d="M44 121C67 84 83 50 119 39c21-7 43 0 53 18 10 19 3 40-15 52-17 11-39 10-55 2l-37 22 11-35c-14 2-24 9-32 23Z" fill="#d4a85f"/>
+<path d="M111 43C88 28 88 10 100 0c8 16 18 22 24 34 7-17 20-25 36-27-4 20-14 34-31 44" fill="#d5a65d" stroke="#102631" stroke-width="4" stroke-linejoin="round"/>
+<path d="M101 62c22-11 46-2 56 17-18 0-30 8-40 22-12-12-24-16-43-13 6-13 14-21 27-26Z" fill="#102631"/>
+<path d="M84 82l22 4-16 13 24 2-26 17" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<path d="M151 51l48-17-41 30" fill="#102631"/>
+<circle cx="141" cy="53" r="5" fill="#102631"/>
+<path d="M14 130C67 45 188 9 300 22c58 7 101 30 139 61" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round"/>
+<path d="M19 143c76 42 205 38 304 7 60-19 106-47 140-83" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
 </g>
-<text x="145" y="91" fill="#F7F7F4" font-family="Georgia,serif" font-size="76" font-weight="700" letter-spacing="5">EHM</text>
-<path d="M150 108H493" stroke="#C6A76B" stroke-width="2"/>
-<text x="150" y="132" fill="#D8C49B" font-family="Arial,sans-serif" font-size="13" letter-spacing="2.2">EURASIAN HOOPOE MART</text>
+<text x="205" y="111" fill="#102631" font-family="Georgia,serif" font-size="91" font-weight="700" letter-spacing="2">EHM</text>
+<text x="207" y="142" fill="#a17a43" font-family="Arial,sans-serif" font-size="14" letter-spacing="2.6">EURASIAN HOOPOE MART</text>
+<path d="M208 157H494" stroke="#c6a76b" stroke-width="1.5"/><path d="M346 157l9 7 9-7" fill="none" stroke="#c6a76b" stroke-width="1.5"/>
 </svg>
