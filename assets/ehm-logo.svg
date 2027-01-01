@@ -11,7 +11,7 @@
 <path d="M14 130C67 45 188 9 300 22c58 7 101 30 139 61" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round"/>
 <path d="M19 143c76 42 205 38 304 7 60-19 106-47 140-83" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
 </g>
-<text x="205" y="111" fill="#102631" font-family="Georgia,serif" font-size="91" font-weight="700" letter-spacing="2">EHM</text>
+<text x="205" y="111" fill="#f7f4ec" font-family="Georgia,serif" font-size="91" font-weight="700" letter-spacing="2">EHM</text>
 <text x="207" y="142" fill="#a17a43" font-family="Arial,sans-serif" font-size="14" letter-spacing="2.6">EURASIAN HOOPOE MART</text>
 <path d="M208 157H494" stroke="#c6a76b" stroke-width="1.5"/><path d="M346 157l9 7 9-7" fill="none" stroke="#c6a76b" stroke-width="1.5"/>
 </svg>
