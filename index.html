@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eurasian Hoopoe Mart LLC - A multi-purpose business company.">
+  <meta name="theme-color" content="#102b35">
+  <title>Eurasian Hoopoe Mart LLC | EHM</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy: #102b35;
+      --gold: #c6a76b;
+      --white: #ffffff;
+      --light: #f5f7f6;
+      --text: #34464b;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+      color: var(--gold);
+    }
+
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    select {
+      padding: 9px;
+      border-radius: 5px;
+      border: 1px solid var(--gold);
+      background: white;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #102b35, #28505a);
+      color: white;
+      text-align: center;
+      padding: 110px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 55px);
+      color: var(--gold);
+      margin-bottom: 15px;
+    }
+
+    .hero p { max-width: 650px; margin: auto; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: var(--gold);
+      color: #102b35;
+      padding: 12px 28px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 75px 8%; text-align: center; }
+
+    section h2 {
+      color: var(--navy);
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .about { background: var(--light); }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .card {
+      padding: 30px 22px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 18px rgba(0,0,0,.06);
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .card h3 { color: var(--navy); margin-bottom: 12px; }
+
+    .brand {
+      background: var(--navy);
+      color: white;
+    }
+
+    .brand h2 { color: var(--gold); }
+
+    .brand .card { color: var(--text); }
+
+    footer {
+      background: #0b2028;
+      color: white;
+      padding: 35px 15px;
+      text-align: center;
+    }
+
+    footer p { margin: 5px; }
+
+    [dir="rtl"] { font-family: Tahoma, Arial, sans-serif; }
+
+    @media(max-width: 650px) {
+      header { justify-content: center; }
+      nav { justify-content: center; gap: 13px; }
+      .hero { padding: 75px 18px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">EHM</div>
+
+  <nav>
+    <a href="#home" data-i18n="navHome">Home</a>
+    <a href="#about" data-i18n="navAbout">About</a>
+    <a href="#brands" data-i18n="navBrands">Brands</a>
+    <a href="#business" data-i18n="navBusiness">Business</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+  </nav>
+
+  <select id="language" aria-label="Select language">
+    <option value="en">English</option>
+    <option value="bn">বাংলা</option>
+    <option value="ar">العربية</option>
+  </select>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <h1 data-i18n="heroTitle">EURASIAN HOOPOE MART</h1>
+    <h2 style="color:white" data-i18n="heroSubtitle">
+      Building Business Beyond Borders
+    </h2>
+    <p data-i18n="heroText">
+      A multi-purpose business company focused on brands,
+      commerce and global business opportunities.
+    </p>
+    <a href="#about" class="btn" data-i18n="heroButton">
+      Discover Our Company
+    </a>
+  </div>
+
+  <section class="about" id="about">
+    <h2 data-i18n="aboutTitle">About Our Company</h2>
+    <p data-i18n="aboutText">
+      Eurasian Hoopoe Mart LLC is a business company
+      focused on building brands, developing commerce
+      and exploring opportunities across markets.
+    </p>
+  </section>
+
+  <section id="brands">
+    <h2 data-i18n="brandsTitle">Our Brands</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>ZAYRAYA</h3>
+        <p data-i18n="zayrayaText">
+          Our consumer product brand.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="brand" id="business">
+    <h2 data-i18n="businessTitle">Our Business Areas</h2>
+    <div class="cards">
+      <div class="card">
+        <h3 data-i18n="area1">E-commerce</h3>
+        <p data-i18n="area1Text">Online retail and marketplace business.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="area2">Brand Development</h3>
+        <p data-i18n="area2Text">Building and developing product brands.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="area3">Global Commerce</h3>
+        <p data-i18n="area3Text">Exploring international business opportunities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 data-i18n="contactTitle">Contact Our Team</h2>
+    <p data-i18n="contactText">
+      Interested in working with us? Get in touch.
+    </p>
+    <a href="mailto:info@eurasianhoopoe.com" class="btn">
+      info@eurasianhoopoe.com
+    </a>
+  </section>
+</main>
+
+<footer>
+  <p><strong>EURASIAN HOOPOE MART LLC</strong></p>
+  <p data-i18n="footerText">Building Business Beyond Borders</p>
+  <p>© <span id="year"></span> Eurasian Hoopoe Mart LLC. All rights reserved.</p>
+</footer>
+
+<script>
+const translations = {
+  en: {
+    navHome:"Home", navAbout:"About", navBrands:"Brands",
+    navBusiness:"Business", navContact:"Contact",
+    heroTitle:"EURASIAN HOOPOE MART",
+    heroSubtitle:"Building Business Beyond Borders",
+    heroText:"A multi-purpose business company focused on brands, commerce and global business opportunities.",
+    heroButton:"Discover Our Company",
+    aboutTitle:"About Our Company",
+    aboutText:"Eurasian Hoopoe Mart LLC is a business company focused on building brands, developing commerce and exploring opportunities across markets.",
+    brandsTitle:"Our Brands", zayrayaText:"Our consumer product brand.",
+    businessTitle:"Our Business Areas",
+    area1:"E-commerce", area1Text:"Online retail and marketplace business.",
+    area2:"Brand Development", area2Text:"Building and developing product brands.",
+    area3:"Global Commerce", area3Text:"Exploring international business opportunities.",
+    contactTitle:"Contact Our Team",
+    contactText:"Interested in working with us? Get in touch.",
+    footerText:"Building Business Beyond Borders"
+  },
+  bn: {
+    navHome:"হোম", navAbout:"আমাদের সম্পর্কে", navBrands:"ব্র্যান্ড",
+    navBusiness:"ব্যবসা", navContact:"যোগাযোগ",
+    heroTitle:"ইউরেশিয়ান হুপো মার্ট",
+    heroSubtitle:"সীমান্ত পেরিয়ে ব্যবসার অগ্রযাত্রা",
+    heroText:"ব্র্যান্ড, বাণিজ্য ও আন্তর্জাতিক ব্যবসার সুযোগ নিয়ে একটি বহুমুখী ব্যবসায়িক প্রতিষ্ঠান।",
+    heroButton:"আমাদের সম্পর্কে জানুন",
+    aboutTitle:"আমাদের কোম্পানি",
+    aboutText:"Eurasian Hoopoe Mart LLC একটি ব্যবসায়িক প্রতিষ্ঠান, যার লক্ষ্য ব্র্যান্ড তৈরি, বাণিজ্যের উন্নয়ন এবং বিভিন্ন বাজারে নতুন সুযোগ অনুসন্ধান।",
+    brandsTitle:"আমাদের ব্র্যান্ড", zayrayaText:"আমাদের কনজিউমার প্রোডাক্ট ব্র্যান্ড।",
+    businessTitle:"আমাদের ব্যবসার ক্ষেত্র",
+    area1:"ই-কমার্স", area1Text:"অনলাইন বিক্রয় ও মার্কেটপ্লেস ব্যবসা।",
+    area2:"ব্র্যান্ড উন্নয়ন", area2Text:"পণ্যের ব্র্যান্ড তৈরি ও উন্নয়ন।",
+    area3:"আন্তর্জাতিক বাণিজ্য", area3Text:"আন্তর্জাতিক ব্যবসার সুযোগ অনুসন্ধান।",
+    contactTitle:"আমাদের সঙ্গে যোগাযোগ",
+    contactText:"আমাদের সঙ্গে কাজ করতে আগ্রহী? যোগাযোগ করুন।",
+    footerText:"সীমান্ত পেরিয়ে ব্যবসার অগ্রযাত্রা"
+  },
+  ar: {
+    navHome:"الرئيسية", navAbout:"من نحن", navBrands:"علاماتنا",
+    navBusiness:"الأعمال", navContact:"اتصل بنا",
+    heroTitle:"يوراسيان هوبو مارت",
+    heroSubtitle:"نبني الأعمال عبر الحدود",
+    heroText:"شركة متعددة الأنشطة تركز على العلامات التجارية والتجارة والفرص التجارية العالمية.",
+    heroButton:"اكتشف شركتنا",
+    aboutTitle:"عن شركتنا",
+    aboutText:"يوراسيان هوبو مارت ذ.م.م شركة تجارية تركز على بناء العلامات التجارية وتطوير التجارة واستكشاف الفرص في الأسواق المختلفة.",
+    brandsTitle:"علاماتنا التجارية", zayrayaText:"علامتنا التجارية للمنتجات الاستهلاكية.",
+    businessTitle:"مجالات أعمالنا",
+    area1:"التجارة الإلكترونية", area1Text:"البيع بالتجزئة عبر الإنترنت والأسواق الإلكترونية.",
+    area2:"تطوير العلامات التجارية", area2Text:"بناء وتطوير العلامات التجارية للمنتجات.",
+    area3:"التجارة العالمية", area3Text:"استكشاف فرص الأعمال الدولية.",
+    contactTitle:"تواصل مع فريقنا",
+    contactText:"هل ترغب في العمل معنا؟ تواصل معنا.",
+    footerText:"نبني الأعمال عبر الحدود"
+  }
+};
+
+const languageSelect = document.getElementById("language");
+
+function setLanguage(lang) {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.dataset.i18n;
+    element.textContent = translations[lang][key] || "";
+  });
+
+  localStorage.setItem("ehm-language", lang);
+}
+
+languageSelect.addEventListener("change", event => {
+  setLanguage(event.target.value);
+});
+
+const savedLanguage = localStorage.getItem("ehm-language") || "en";
+languageSelect.value = savedLanguage;
+setLanguage(savedLanguage);
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
