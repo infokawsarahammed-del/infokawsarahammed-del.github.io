@@ -1,23 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="title desc">
-<title id="title">EHM — Eurasian Hoopoe Mart LLC</title>
-<desc id="desc">Luxury gold hoopoe bird emblem and ivory EHM corporate wordmark on a deep navy background.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-labelledby="title desc">
+<title id="title">EHM — Eurasian Hoopoe Mart LLC animated logo</title>
+<desc id="desc">A golden hoopoe bird gently flies through the EHM monogram on a transparent background.</desc>
 <defs>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4dfae"/><stop offset=".48" stop-color="#c89b52"/><stop offset="1" stop-color="#8f6935"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4dfae"/><stop offset=".48" stop-color="#c89b52"/><stop offset="1" stop-color="#8f6935"/></linearGradient>
  <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#d9d0bc"/></linearGradient>
+ <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="760" height="170" rx="5" fill="#102631"/>
-<g transform="translate(18 8)">
- <path d="M8 119C39 45 119 4 202 14c48 6 82 26 112 57" fill="none" stroke="url(#gold)" stroke-width="2.8"/>
- <path d="M10 128c73 40 201 42 303 7" fill="none" stroke="url(#gold)" stroke-width="2.2"/>
- <path d="M48 113c22-39 45-69 75-72 24-3 38 14 35 31-3 17-21 28-40 23l-28 24 5-22c-18 1-34 6-47 16Z" fill="url(#gold)" stroke="#8c6636" stroke-width="1.2"/>
- <path d="M112 42c-20-12-22-26-13-39 10 13 18 18 22 29 7-15 18-23 33-26-3 17-11 29-26 38" fill="url(#gold)" stroke="#a97c3d" stroke-width="1.5" stroke-linejoin="round"/>
- <path d="M94 72c20-13 44-7 55 10-16 1-27 8-37 20-11-11-23-15-39-12 5-8 12-14 21-18Z" fill="#102631"/>
- <path d="M80 88l22 4-17 12 23 2-23 14" fill="none" stroke="#f6f0df" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M153 58l39-12-35 23" fill="#d6aa61"/>
- <circle cx="140" cy="55" r="3.5" fill="#102631"/>
- <path d="M186 20c22 17 37 42 41 68M205 18c-7 20-10 40-8 61M171 17c-1 17 1 32 7 47" fill="none" stroke="#c99d57" stroke-width="1.2" opacity=".55"/>
+<path d="M22 145C145 23 302 8 447 30c120 18 243 65 430 23" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".55"/>
+<path d="M36 157c176 38 346 26 493-6 109-24 204-58 322-101" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity=".42"/>
+<text x="172" y="124" fill="url(#ivory)" font-family="Georgia,serif" font-size="124" font-weight="700" letter-spacing="4">EHM</text>
+<path d="M177 139H850" stroke="url(#gold)" stroke-width="1.6"/>
+<text x="181" y="163" fill="#d8b779" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">EURASIAN HOOPOE MART LLC</text>
+<text x="181" y="181" fill="#e5d1a7" font-family="Arial,sans-serif" font-size="8" letter-spacing="3.1">BUILDING BUSINESS BEYOND BORDERS</text>
+<!-- The bird travels across the monogram in a calm, continuous loop. -->
+<g>
+ <animateTransform attributeName="transform" type="translate" values="-90 0;610 -3;-90 0" keyTimes="0;0.53;1" dur="7.2s" repeatCount="indefinite"/>
+ <g transform="translate(0 0)" filter="url(#softGlow)">
+  <animateTransform attributeName="transform" additive="sum" type="translate" values="0 0;0 -7;0 0;0 5;0 0" dur="1.8s" repeatCount="indefinite"/>
+  <!-- body and tail -->
+  <path d="M30 84c20-22 48-27 67-15 15 10 18 30 5 43-14 15-41 15-63 2L8 131l17-31Z" fill="url(#gold)" stroke="#8d6838" stroke-width="1.5"/>
+  <path d="M45 103 4 143l54-25Z" fill="#c5964e" stroke="#8d6838" stroke-width="1.2"/>
+  <!-- wing flaps -->
+  <g transform="rotate(-7 58 88)">
+   <animateTransform attributeName="transform" type="rotate" values="-8 58 88;24 58 88;-8 58 88" dur=".62s" repeatCount="indefinite"/>
+   <path d="M38 91C44 54 76 37 112 52c-14 10-18 19-21 30 16-8 28-7 42 0-17 8-29 20-36 34-22-12-40-14-59-25Z" fill="#f0d7a5" stroke="#9c713a" stroke-width="1.8"/>
+   <path d="M50 89c21-20 40-24 58-19M55 98c24-15 42-17 60-11M65 107c20-10 34-11 49-6" fill="none" stroke="#102631" stroke-width="5" stroke-linecap="round"/>
+   <path d="M51 86c16-15 28-19 40-20M58 99c16-10 29-13 43-11" fill="none" stroke="#fff8e8" stroke-width="2.8"/>
+  </g>
+  <!-- head, crest and beak -->
+  <path d="M80 76c7-17 25-21 39-12 12 8 12 23 1 32-13 10-32 3-40-20Z" fill="#dba95c" stroke="#936a37" stroke-width="1.4"/>
+  <path d="M86 67C69 53 70 39 79 27c8 13 14 18 18 28 8-16 20-21 34-22-4 16-12 27-26 34" fill="url(#gold)" stroke="#9c713a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M118 78 159 70 121 85Z" fill="#d6b47c" stroke="#8e6b40" stroke-width="1.1"/>
+  <circle cx="109" cy="75" r="3.5" fill="#102631"/><circle cx="110" cy="74" r="1.1" fill="#fff"/>
+  <path d="M62 122l-4 13m24-11-1 12" stroke="#c89b52" stroke-width="2" stroke-linecap="round"/>
+ </g>
 </g>
-<text x="350" y="111" fill="url(#ivory)" font-family="Georgia,serif" font-size="92" font-weight="700" letter-spacing="3">EHM</text>
-<path d="M352 124H714" stroke="url(#gold)" stroke-width="1.5"/>
-<text x="354" y="146" fill="#d8b779" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.2">EURASIAN HOOPOE MART LLC</text>
 </svg>
