@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" role="img" aria-labelledby="title desc">
+<title id="title">EHM — Eurasian Hoopoe Mart</title><desc id="desc">A gold hoopoe bird and globe emblem beside the EHM wordmark.</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8D3A1"/><stop offset="1" stop-color="#B88B49"/></linearGradient></defs>
+<g transform="translate(8 9)">
+<circle cx="67" cy="67" r="58" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+<path d="M30 91C39 75 46 57 60 48c10-7 23-7 31 0 8 7 10 17 6 25-4 9-15 14-26 12l-16 13 3-18c-12 1-20 5-28 11Z" fill="#D5B477"/>
+<path d="M57 47C48 35 49 22 57 12c4 11 10 16 13 25 4-12 12-19 23-22-2 14-7 25-18 34" fill="#C69D5E" stroke="#102631" stroke-width="2" stroke-linejoin="round"/>
+<path d="M69 57c14-5 25 1 32 12-13 0-21 4-28 12-7-8-14-12-26-12 5-7 12-11 22-12Z" fill="#102631"/>
+<path d="M58 69l12 4-10 7 13 3-16 7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M91 53l28-10-24 17" fill="#102631"/>
+<path d="M48 100l-8 11m35-14 4 13" stroke="#B88B49" stroke-width="3" stroke-linecap="round"/>
+<path d="M18 72h98M67 10v114" stroke="#C6A76B" stroke-opacity=".18"/>
+</g>
+<text x="145" y="91" fill="#F7F7F4" font-family="Georgia,serif" font-size="76" font-weight="700" letter-spacing="5">EHM</text>
+<path d="M150 108H493" stroke="#C6A76B" stroke-width="2"/>
+<text x="150" y="132" fill="#D8C49B" font-family="Arial,sans-serif" font-size="13" letter-spacing="2.2">EURASIAN HOOPOE MART</text>
+</svg>
