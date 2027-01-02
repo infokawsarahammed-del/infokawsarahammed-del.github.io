@@ -1,38 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-labelledby="title desc">
-<title id="title">EHM — Eurasian Hoopoe Mart LLC animated logo</title>
-<desc id="desc">A golden hoopoe bird gently flies through the EHM monogram on a transparent background.</desc>
+<title id="title">EHM — Eurasian Hoopoe Mart LLC</title>
+<desc id="desc">Elegant EHM monogram with a refined golden hoopoe bird in flight.</desc>
 <defs>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4dfae"/><stop offset=".48" stop-color="#c89b52"/><stop offset="1" stop-color="#8f6935"/></linearGradient>
- <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#d9d0bc"/></linearGradient>
- <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8d4a5"/><stop offset=".48" stop-color="#b58b4f"/><stop offset="1" stop-color="#806037"/></linearGradient>
+ <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#263a42"/><stop offset="1" stop-color="#142a33"/></linearGradient>
+ <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<path d="M22 145C145 23 302 8 447 30c120 18 243 65 430 23" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".55"/>
-<path d="M36 157c176 38 346 26 493-6 109-24 204-58 322-101" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity=".42"/>
-<text x="172" y="124" fill="url(#ivory)" font-family="Georgia,serif" font-size="124" font-weight="700" letter-spacing="4">EHM</text>
-<path d="M177 139H850" stroke="url(#gold)" stroke-width="1.6"/>
-<text x="181" y="163" fill="#d8b779" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">EURASIAN HOOPOE MART LLC</text>
-<text x="181" y="181" fill="#e5d1a7" font-family="Arial,sans-serif" font-size="8" letter-spacing="3.1">BUILDING BUSINESS BEYOND BORDERS</text>
-<!-- The bird travels across the monogram in a calm, continuous loop. -->
-<g>
- <animateTransform attributeName="transform" type="translate" values="-90 0;610 -3;-90 0" keyTimes="0;0.53;1" dur="7.2s" repeatCount="indefinite"/>
- <g transform="translate(0 0)" filter="url(#softGlow)">
-  <animateTransform attributeName="transform" additive="sum" type="translate" values="0 0;0 -7;0 0;0 5;0 0" dur="1.8s" repeatCount="indefinite"/>
-  <!-- body and tail -->
-  <path d="M30 84c20-22 48-27 67-15 15 10 18 30 5 43-14 15-41 15-63 2L8 131l17-31Z" fill="url(#gold)" stroke="#8d6838" stroke-width="1.5"/>
-  <path d="M45 103 4 143l54-25Z" fill="#c5964e" stroke="#8d6838" stroke-width="1.2"/>
-  <!-- wing flaps -->
-  <g transform="rotate(-7 58 88)">
-   <animateTransform attributeName="transform" type="rotate" values="-8 58 88;24 58 88;-8 58 88" dur=".62s" repeatCount="indefinite"/>
-   <path d="M38 91C44 54 76 37 112 52c-14 10-18 19-21 30 16-8 28-7 42 0-17 8-29 20-36 34-22-12-40-14-59-25Z" fill="#f0d7a5" stroke="#9c713a" stroke-width="1.8"/>
-   <path d="M50 89c21-20 40-24 58-19M55 98c24-15 42-17 60-11M65 107c20-10 34-11 49-6" fill="none" stroke="#102631" stroke-width="5" stroke-linecap="round"/>
-   <path d="M51 86c16-15 28-19 40-20M58 99c16-10 29-13 43-11" fill="none" stroke="#fff8e8" stroke-width="2.8"/>
-  </g>
-  <!-- head, crest and beak -->
-  <path d="M80 76c7-17 25-21 39-12 12 8 12 23 1 32-13 10-32 3-40-20Z" fill="#dba95c" stroke="#936a37" stroke-width="1.4"/>
-  <path d="M86 67C69 53 70 39 79 27c8 13 14 18 18 28 8-16 20-21 34-22-4 16-12 27-26 34" fill="url(#gold)" stroke="#9c713a" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M118 78 159 70 121 85Z" fill="#d6b47c" stroke="#8e6b40" stroke-width="1.1"/>
-  <circle cx="109" cy="75" r="3.5" fill="#102631"/><circle cx="110" cy="74" r="1.1" fill="#fff"/>
-  <path d="M62 122l-4 13m24-11-1 12" stroke="#c89b52" stroke-width="2" stroke-linecap="round"/>
+<path d="M24 146C145 27 290 12 434 29c134 16 251 59 442 25" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".7"/>
+<path d="M40 158c165 28 318 20 466-12 132-28 239-64 359-105" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity=".42"/>
+<text x="165" y="119" fill="url(#navy)" font-family="Georgia,serif" font-size="119" font-weight="700" letter-spacing="3">EHM</text>
+<path d="M170 137H850" stroke="url(#gold)" stroke-width="1.7"/>
+<text x="174" y="160" fill="#987342" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">EURASIAN HOOPOE MART LLC</text>
+<text x="174" y="179" fill="#6d746f" font-family="Arial,sans-serif" font-size="8.5" letter-spacing="3.2">BUILDING BUSINESS BEYOND BORDERS</text>
+<g transform="translate(610 2)" filter="url(#glow)">
+ <animateTransform attributeName="transform" type="translate" values="610 2;615 -3;610 2" dur="4s" repeatCount="indefinite"/>
+ <path d="M54 91c27-24 57-26 79-10 15 11 17 28 5 41-17 17-49 12-73-2l-42 24 19-39Z" fill="url(#gold)" stroke="#806037" stroke-width="1.6"/>
+ <path d="M54 111 13 151l58-27Z" fill="#b58b4f" stroke="#806037" stroke-width="1.3"/>
+ <g>
+  <animateTransform attributeName="transform" type="rotate" values="-9 84 91;20 84 91;-9 84 91" dur=".8s" repeatCount="indefinite"/>
+  <path d="M61 94C65 53 96 31 139 47c-16 11-21 22-24 34 17-9 32-8 48 1-21 10-34 24-43 40-23-13-40-18-59-28Z" fill="#e8d4a5" stroke="#8a683d" stroke-width="2"/>
+  <path d="M73 88c22-20 43-26 62-22M78 100c24-15 43-19 62-12M87 111c20-10 35-12 50-6" fill="none" stroke="#a57b42" stroke-width="4" stroke-linecap="round"/>
  </g>
+ <path d="M105 82c8-17 26-21 40-12 12 8 12 23 1 32-13 10-32 3-41-20Z" fill="#c99b59" stroke="#806037" stroke-width="1.5"/>
+ <path d="M111 72c-17-14-17-28-8-41 8 12 14 18 18 28 8-16 21-22 35-23-4 16-12 27-26 34" fill="url(#gold)" stroke="#806037" stroke-width="1.6" stroke-linejoin="round"/>
+ <path d="M143 84 184 76 146 91Z" fill="#caa66d" stroke="#806037" stroke-width="1.2"/>
+ <circle cx="135" cy="80" r="3.4" fill="#1b3038"/><circle cx="136" cy="79" r="1" fill="#fff"/>
 </g>
 </svg>
