@@ -150,6 +150,18 @@ img{max-width:100%;display:block}
 .gallery-modal{position:fixed;inset:0;z-index:1000;background:rgba(5,17,22,.88);display:none;align-items:center;justify-content:center;padding:24px}.gallery-modal.open{display:flex}.gallery-dialog{width:min(1050px,100%);max-height:92vh;overflow:auto;background:#f8f7f3;color:var(--navy);padding:24px;position:relative}.gallery-close{position:absolute;right:18px;top:14px;border:0;background:var(--navy);color:white;width:38px;height:38px;font-size:22px;cursor:pointer}.gallery-heading{padding-right:50px;margin-bottom:18px}.gallery-heading h2{font:600 32px "Playfair Display",Georgia,serif}.gallery-heading p{font-size:12px;color:var(--muted)}.gallery-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(230px,.7fr);gap:22px}.gallery-main{background:#efede6;min-height:400px;display:grid;place-items:center}.gallery-main img{width:100%;height:100%;max-height:570px;object-fit:contain}.gallery-side{display:flex;flex-direction:column;gap:12px}.gallery-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.gallery-thumb{border:1px solid #ddd5c7;background:white;padding:3px;cursor:pointer}.gallery-thumb.active{border:2px solid var(--gold)}.gallery-thumb img{width:100%;aspect-ratio:1;object-fit:contain}.gallery-spec{border-top:1px solid #ddd5c7;padding-top:12px;font-size:12px;color:#59666a}.gallery-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.gallery-actions .btn{font-size:10px;padding:11px 13px}
 @media(max-width:760px){.zayraya-product .zayraya-art{height:205px}.gallery-modal{padding:8px}.gallery-dialog{padding:16px}.gallery-layout{grid-template-columns:1fr}.gallery-main{min-height:270px}.gallery-side{gap:10px}.gallery-thumbs{grid-template-columns:repeat(4,1fr)}.gallery-heading h2{font-size:25px}}
 @media (prefers-reduced-motion: reduce){.logo-link img,.footer-brand{animation:none}}
+
+/* Cookie preference notice */
+.cookie-consent{position:fixed;left:22px;right:22px;bottom:20px;z-index:2000;display:none;align-items:center;justify-content:space-between;gap:24px;max-width:1040px;margin:0 auto;padding:20px 22px;background:#fffdfa;border:1px solid #d9c9aa;box-shadow:0 18px 55px rgba(24,43,58,.18);border-radius:8px}
+.cookie-consent.is-visible{display:flex}.cookie-consent-copy{max-width:650px}
+.cookie-consent h2{font:600 19px "Playfair Display",Georgia,serif;color:#182b3a;margin-bottom:5px}
+.cookie-consent p{font-size:12px;line-height:1.6;color:#58646a}
+.cookie-consent-actions{display:flex;gap:9px;flex-wrap:wrap;flex-shrink:0}
+.cookie-consent button{border:1px solid #a97828;padding:11px 15px;font:700 10px "DM Sans",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.cookie-accept{background:#a97828;color:#fff}.cookie-reject{background:transparent;color:#182b3a}
+.cookie-consent button:focus-visible{outline:3px solid #182b3a;outline-offset:3px}
+@media(max-width:650px){.cookie-consent{left:12px;right:12px;bottom:12px;align-items:stretch;flex-direction:column;gap:13px;padding:17px 16px;max-height:80vh;overflow:auto}.cookie-consent h2{font-size:18px}.cookie-consent p{font-size:11px}.cookie-consent-actions{display:grid;grid-template-columns:1fr 1fr}.cookie-consent button{padding:12px 8px;font-size:9px}}
+
 </style>
 </head>
 <body>
@@ -206,6 +218,18 @@ img{max-width:100%;display:block}
 <section class="section contact-section" id="contact"><div class="container"><div class="section-kicker">Get in touch</div><h2 class="section-title">Let's start a conversation.</h2><p class="section-lead">For business enquiries, partnerships or general questions, contact our team.</p><div class="contact-grid"><div class="contact-card"><span>Business inquiries</span><a href="mailto:info@eurasianhoopoe.com">info@eurasianhoopoe.com</a></div><div class="contact-card"><span>Direct contact</span><a href="mailto:infokawsarahammed@gmail.com">infokawsarahammed@gmail.com</a></div></div></div></section>
 <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="ZAYRAYA product photo gallery"><div class="gallery-dialog"><button class="gallery-close" id="galleryClose" aria-label="Close gallery">×</button><div class="gallery-heading"><div class="section-kicker">ZAYRAYA product gallery</div><h2 id="galleryTitle">40oz Stainless Steel Tumbler</h2><p>Explore product views, features, dimensions and lifestyle photography.</p></div><div class="gallery-layout"><div class="gallery-main"><img id="galleryMainImage" src="" alt="ZAYRAYA product photo"></div><div class="gallery-side"><div class="gallery-thumbs" id="galleryThumbs"></div><div class="gallery-spec"><strong>40oz Stainless Steel Tumbler</strong><br>304 stainless steel · Double-wall vacuum insulated · Matte powder-coated finish</div><div class="gallery-actions"><a class="btn btn-gold" id="galleryAmazon" href="#" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a><a class="btn btn-outline" style="color:var(--navy);border-color:var(--gold)" href="mailto:info@eurasianhoopoe.com?subject=ZAYRAYA%20Supplier%20Enquiry">Supplier Enquiry</a></div></div></div></div></div></main>
 <footer class="site-footer"><div class="container"><div class="footer-top"><img class="footer-brand" src="assets/ehm-logo.svg" alt="EHM"><div class="footer-links"><a href="#about">About</a><a href="#brands">Brands</a><a href="#business">Business</a><a href="#partnership">Partnership</a><a href="#contact">Contact</a></div></div><div class="footer-bottom"><span>Florida, United States</span><span>© <span id="year"></span> Eurasian Hoopoe Mart LLC. All rights reserved.</span></div></div></footer>
+
+<div class="cookie-consent" id="cookieConsent" role="dialog" aria-label="Cookie preferences" aria-live="polite" aria-modal="false">
+  <div class="cookie-consent-copy">
+    <h2>Cookie preferences</h2>
+    <p>We use essential browser storage to keep this website working and remember your preferences. Optional analytics or advertising cookies are not currently enabled. You can accept all or continue with only necessary storage.</p>
+  </div>
+  <div class="cookie-consent-actions">
+    <button class="cookie-reject" id="cookieReject" type="button">Only necessary</button>
+    <button class="cookie-accept" id="cookieAccept" type="button">Accept all</button>
+  </div>
+</div>
+
 <script>
 const translations={
 en:{home:"Home",about:"About",brands:"Brands",business:"Business",contact:"Contact",heroTitle:"EURASIAN HOOPOE MART",heroSubtitle:"Building Business Beyond Borders",heroText:"A multi-purpose business company focused on brands, commerce and global business opportunities.",heroButton:"Discover Our Company",aboutTitle:"About Our Company",aboutText:"Eurasian Hoopoe Mart LLC is a Florida-based limited liability company focused on building brands, developing commerce and exploring opportunities across markets.",establishedLabel:"Established",locationLabel:"Florida, United States",brandsTitle:"Our Brands",zayrayaText:"Our consumer product brand.",businessTitle:"Our Business Areas",area1:"E-commerce",area1Text:"Online retail and marketplace business.",area2:"Brand Development",area2Text:"Building and developing product brands.",area3:"Global Commerce",area3Text:"Exploring international business opportunities.",contactTitle:"Contact Our Team",contactText:"For business inquiries or direct communication, please contact us.",businessEmailLabel:"Business Inquiries",directEmailLabel:"Direct Contact",footerText:"Building Business Beyond Borders"},
@@ -248,6 +272,21 @@ document.querySelectorAll(".zayraya-open").forEach(btn=>btn.addEventListener("cl
 function closeZayrayaGallery(){galleryModal.classList.remove("open");document.body.style.overflow="";}
 document.getElementById("galleryClose").addEventListener("click",closeZayrayaGallery);galleryModal.addEventListener("click",e=>{if(e.target===galleryModal)closeZayrayaGallery()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeZayrayaGallery()});
 
+
+
+/* Cookie consent: remember the visitor's choice without loading optional trackers */
+(function(){
+  const banner=document.getElementById("cookieConsent");
+  const accept=document.getElementById("cookieAccept");
+  const reject=document.getElementById("cookieReject");
+  const key="ehm-cookie-consent-v1";
+  let savedChoice=null;
+  try{savedChoice=localStorage.getItem(key)}catch(e){}
+  if(savedChoice!=="accepted"&&savedChoice!=="necessary"){banner.classList.add("is-visible")}
+  function saveChoice(choice){try{localStorage.setItem(key,choice)}catch(e){}banner.classList.remove("is-visible")}
+  accept.addEventListener("click",()=>saveChoice("accepted"));
+  reject.addEventListener("click",()=>saveChoice("necessary"));
+})();
 
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
