@@ -126,12 +126,40 @@ img{max-width:100%;display:block}
 .contact-card{padding:30px;border:1px solid var(--line);background:var(--ivory)}
 .contact-card span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#9b7947;font-weight:700}
 .contact-card a{display:block;margin-top:8px;color:var(--navy);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
-.site-footer{background:#eee5d6;color:#182b3a;padding:42px 0 22px;border-top:1px solid #d8c8ad}
-.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-bottom:30px;border-bottom:1px solid rgba(24,43,58,.16)}
-.footer-brand{width:300px;height:auto;display:block}
-.footer-links{display:flex;gap:20px;flex-wrap:wrap}
-.footer-links a{font-size:11px;color:#263744;text-decoration:none}
-.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding-top:20px;color:#647078;font-size:11px}
+.site-footer{background:#eee8dc;color:#26343a;padding:48px 0 22px;border-top:1px solid #d8cbb5}
+.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-bottom:25px;border-bottom:1px solid rgba(38,52,58,.16)}
+.footer-brand{width:245px;height:auto;display:block}
+.footer-intro{max-width:360px;color:#697276;font-size:13px;line-height:1.7;margin-top:12px}
+.footer-groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding:27px 0 25px;border-bottom:1px solid rgba(38,52,58,.16)}
+.footer-group h3{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#967344;margin:0 0 13px}
+.footer-group a{display:block;width:fit-content;margin:8px 0;color:#35434a;text-decoration:none;font-size:12px;transition:color .2s}
+.footer-group a:hover{color:#a17b45}
+.footer-contact{background:rgba(255,255,255,.42);border:1px solid rgba(183,154,104,.3);padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:22px}
+.footer-contact strong{display:block;font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:600;color:#26343a}
+.footer-contact span{font-size:11px;color:#747b7d;letter-spacing:.08em;text-transform:uppercase}
+.footer-contact a{color:#8d6d3e;text-decoration:none;font-size:13px;font-weight:700}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;padding-top:20px;color:#647078;font-size:11px}
+.footer-bottom .footer-legal{display:flex;gap:16px;flex-wrap:wrap}
+.footer-bottom a{color:#647078;text-decoration:none}
+@media(max-width:760px){
+ .site-footer{padding:27px 0 16px}
+ .footer-top{align-items:center;flex-direction:column;text-align:center;gap:9px;padding-bottom:18px}
+ .footer-brand{width:190px;max-width:68%}
+ .footer-intro{font-size:12px;max-width:310px;margin-top:4px}
+ .footer-groups{display:block;padding:10px 0 14px}
+ .footer-group{border-bottom:1px solid rgba(38,52,58,.2)}
+ .footer-group h3{margin:0}
+ .footer-group details>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:52px;cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#34434a}
+ .footer-group details>summary::-webkit-details-marker{display:none}
+ .footer-group details>summary:after{content:"+";font-size:22px;font-weight:300;color:#967344;line-height:1}
+ .footer-group details[open]>summary:after{content:"−"}
+ .footer-group .footer-group-links{padding:0 0 12px}
+ .footer-group a{font-size:13px;margin:9px 0}
+ .footer-contact{margin-top:16px;padding:14px;display:block;text-align:center}
+ .footer-contact a{display:block;margin-top:6px;overflow-wrap:anywhere}
+ .footer-bottom{flex-direction:column;text-align:center;gap:9px;padding-top:14px;line-height:1.55}
+ .footer-bottom .footer-legal{justify-content:center;gap:10px 15px}
+}
 [dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}
 [dir="rtl"] .eyebrow:before{display:none}
 [dir="rtl"] .hero-grid,[dir="rtl"] .about-grid{direction:rtl}
@@ -273,6 +301,19 @@ html[lang="bn"] body h1,html[lang="bn"] body h2,html[lang="bn"] body h3{line-hei
   .site-footer{padding:22px 0 14px}
 }
 
+
+@media(max-width:760px){
+ .header-inner{row-gap:6px;padding:10px 0 9px}
+ .logo-link img{width:180px;height:52px}
+ .menu-toggle{width:43px;height:43px;font-size:22px}
+ #language{width:132px;max-width:132px;min-height:37px;padding:6px 8px;font-size:12px}
+}
+@media(max-width:430px){
+ .logo-link img{width:168px;height:48px}
+ .menu-toggle{width:41px;height:41px}
+ #language{width:126px;max-width:126px;min-height:35px}
+}
+
 </style>
 </head>
 <body>
@@ -328,7 +369,20 @@ html[lang="bn"] body h1,html[lang="bn"] body h2,html[lang="bn"] body h3{line-hei
 <section class="section" id="why-ehm"><div class="container"><div class="section-kicker">Our approach</div><h2 class="section-title">Built around thoughtful growth.</h2><div class="why-grid"><div class="why-item"><h3>Brand-led</h3><p>Clear identities and purposeful product experiences.</p></div><div class="why-item"><h3>Customer-minded</h3><p>Attention to usefulness, presentation and service.</p></div><div class="why-item"><h3>Globally aware</h3><p>An international outlook across markets and cultures.</p></div><div class="why-item"><h3>Built for growth</h3><p>A flexible foundation for future brands and commerce.</p></div></div></div></section>
 <section class="section contact-section" id="contact"><div class="container"><div class="section-kicker">Get in touch</div><h2 class="section-title">Let's start a conversation.</h2><p class="section-lead">For business enquiries, partnerships or general questions, contact our team.</p><div class="contact-grid"><div class="contact-card"><span>Business inquiries</span><a href="mailto:info@eurasianhoopoe.com">info@eurasianhoopoe.com</a></div><div class="contact-card"><span>Direct contact</span><a href="mailto:infokawsarahammed@gmail.com">infokawsarahammed@gmail.com</a></div></div></div></section>
 <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="ZAYRAYA product photo gallery"><div class="gallery-dialog"><button class="gallery-close" id="galleryClose" aria-label="Close gallery">×</button><div class="gallery-heading"><div class="section-kicker">ZAYRAYA product gallery</div><h2 id="galleryTitle">40oz Stainless Steel Tumbler</h2><p>Explore product views, features, dimensions and lifestyle photography.</p></div><div class="gallery-layout"><div class="gallery-main"><img id="galleryMainImage" src="" alt="ZAYRAYA product photo"></div><div class="gallery-side"><div class="gallery-thumbs" id="galleryThumbs"></div><div class="gallery-spec"><strong>40oz Stainless Steel Tumbler</strong><br>304 stainless steel · Double-wall vacuum insulated · Matte powder-coated finish</div><div class="gallery-actions"><a class="btn btn-gold" id="galleryAmazon" href="#" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a><a class="btn btn-outline" style="color:var(--navy);border-color:var(--gold)" href="mailto:info@eurasianhoopoe.com?subject=ZAYRAYA%20Supplier%20Enquiry">Supplier Enquiry</a></div></div></div></div></div></main>
-<footer class="site-footer"><div class="container"><div class="footer-top"><img class="footer-brand" src="assets/ehm-main-logo-transparent.webp" alt="Eurasian Hoopoe Mart LLC official corporate logo"><div class="footer-links"><a href="#about">About</a><a href="#brands">Brands</a><a href="#business">Business</a><a href="#partnership">Partnership</a><a href="#contact">Contact</a></div></div><div class="footer-bottom"><span>Florida, United States</span><span>© <span id="year"></span> Eurasian Hoopoe Mart LLC. All rights reserved.</span></div></div></footer>
+<footer class="site-footer">
+<div class="container">
+ <div class="footer-top">
+  <div><img class="footer-brand" src="assets/ehm-main-logo-transparent.webp" alt="Eurasian Hoopoe Mart LLC official corporate logo"><p class="footer-intro">Building purposeful brands, connecting markets and creating meaningful opportunities through a long-term global business outlook.</p></div>
+ </div>
+ <div class="footer-groups">
+  <div class="footer-group"><details><summary>Company</summary><div class="footer-group-links"><a href="#about">About EHM</a><a href="#about">Our Approach</a><a href="#markets">Global Outlook</a></div></details></div>
+  <div class="footer-group"><details><summary>Brands &amp; Business</summary><div class="footer-group-links"><a href="#brands">Our Brands</a><a href="#zayraya-collection">ZAYRAYA Collection</a><a href="#business">Business Areas</a></div></details></div>
+  <div class="footer-group"><details><summary>Partnership</summary><div class="footer-group-links"><a href="#partnership">Work with EHM</a><a href="mailto:info@eurasianhoopoe.com?subject=Supplier%20Enquiry">Supplier Enquiry</a><a href="mailto:info@eurasianhoopoe.com?subject=Business%20Enquiry">Business Enquiry</a></div></details></div>
+  <div class="footer-group"><details><summary>Contact</summary><div class="footer-group-links"><a href="#contact">Contact Details</a><a href="mailto:info@eurasianhoopoe.com">Business Email</a><a href="mailto:infokawsarahammed@gmail.com">Direct Email</a></div></details></div>
+ </div>
+ <div class="footer-contact"><div><span>Have a business opportunity?</span><strong>Let's build something meaningful.</strong></div><a href="mailto:info@eurasianhoopoe.com?subject=Business%20Partnership%20Enquiry">Contact EHM ↗</a></div>
+ <div class="footer-bottom"><span>Florida, United States</span><div class="footer-legal"><span>© <span id="year"></span> Eurasian Hoopoe Mart LLC.</span><span>All rights reserved.</span></div></div>
+</div></footer>
 
 <div class="cookie-consent" id="cookieConsent" role="dialog" aria-label="Cookie preferences" aria-live="polite" aria-modal="false">
   <div class="cookie-consent-copy">
