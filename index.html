@@ -314,6 +314,27 @@ html[lang="bn"] body h1,html[lang="bn"] body h2,html[lang="bn"] body h3{line-hei
  #language{width:126px;max-width:126px;min-height:35px}
 }
 
+
+.footer-vision{margin:28px 0 4px;padding:27px 30px 24px;background:linear-gradient(120deg,rgba(255,255,255,.58),rgba(255,255,255,.24));border:1px solid rgba(183,154,104,.28);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:28px;align-items:center}
+.footer-vision-kicker{display:block;color:#967344;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:9px}
+.footer-vision h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(27px,3vw,38px);line-height:1.15;font-weight:600;letter-spacing:-.025em;color:#26343a;margin:0 0 7px}
+.footer-vision h3{font-family:"Playfair Display",Georgia,serif;font-size:17px;font-style:italic;font-weight:500;color:#967344;margin:0 0 10px}
+.footer-vision p{max-width:620px;color:#697276;font-size:12px;line-height:1.75;margin:0}
+.footer-pillars{display:grid;grid-template-columns:1fr;gap:0;border-left:1px solid rgba(183,154,104,.35);padding-left:24px}
+.footer-pillar{display:flex;align-items:center;gap:15px;padding:12px 0;border-bottom:1px solid rgba(38,52,58,.12)}
+.footer-pillar:last-child{border-bottom:0}
+.footer-pillar span{font-family:"Playfair Display",Georgia,serif;color:#a17b45;font-size:18px}
+.footer-pillar strong{font-size:12px;font-weight:600;letter-spacing:.025em;color:#35434a}
+@media(max-width:760px){
+ .footer-vision{margin:18px 0 0;padding:20px 17px;grid-template-columns:1fr;gap:13px;text-align:left}
+ .footer-vision-kicker{font-size:9px;letter-spacing:.16em}
+ .footer-vision h2{font-size:29px}
+ .footer-vision h3{font-size:16px}
+ .footer-vision p{font-size:12px;line-height:1.7}
+ .footer-pillars{border-left:0;border-top:1px solid rgba(183,154,104,.3);padding:5px 0 0;grid-template-columns:1fr;gap:0}
+ .footer-pillar{padding:9px 0}
+}
+
 </style>
 </head>
 <body>
@@ -374,6 +395,19 @@ html[lang="bn"] body h1,html[lang="bn"] body h2,html[lang="bn"] body h3{line-hei
  <div class="footer-top">
   <div><img class="footer-brand" src="assets/ehm-main-logo-transparent.webp" alt="Eurasian Hoopoe Mart LLC official corporate logo"><p class="footer-intro">Building purposeful brands, connecting markets and creating meaningful opportunities through a long-term global business outlook.</p></div>
  </div>
+ <section class="footer-vision" aria-label="EHM global business vision">
+  <div class="footer-vision-copy">
+   <span class="footer-vision-kicker">OUR GLOBAL BUSINESS APPROACH</span>
+   <h2>A vision beyond borders.</h2>
+   <h3>Built on purpose. Driven by opportunity.</h3>
+   <p>We believe meaningful brands and lasting partnerships are built through thoughtful strategy, reliability and a long-term perspective. EHM brings together brand development, commerce and international market opportunities under one business vision.</p>
+  </div>
+  <div class="footer-pillars">
+   <div class="footer-pillar"><span>01</span><strong>Brand Development</strong></div>
+   <div class="footer-pillar"><span>02</span><strong>Global Commerce</strong></div>
+   <div class="footer-pillar"><span>03</span><strong>Market Expansion</strong></div>
+  </div>
+ </section>
  <div class="footer-groups">
   <div class="footer-group"><details><summary>Company</summary><div class="footer-group-links"><a href="#about">About EHM</a><a href="#about">Our Approach</a><a href="#markets">Global Outlook</a></div></details></div>
   <div class="footer-group"><details><summary>Brands &amp; Business</summary><div class="footer-group-links"><a href="#brands">Our Brands</a><a href="#zayraya-collection">ZAYRAYA Collection</a><a href="#business">Business Areas</a></div></details></div>
