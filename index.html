@@ -126,12 +126,12 @@ img{max-width:100%;display:block}
 .contact-card{padding:30px;border:1px solid var(--line);background:var(--ivory)}
 .contact-card span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#9b7947;font-weight:700}
 .contact-card a{display:block;margin-top:8px;color:var(--navy);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
-.site-footer{background:#0b1d25;color:#dce3e3;padding:42px 0 22px}
-.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.13)}
+.site-footer{background:#eee5d6;color:#182b3a;padding:42px 0 22px;border-top:1px solid #d8c8ad}
+.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-bottom:30px;border-bottom:1px solid rgba(24,43,58,.16)}
 .footer-brand{width:300px;height:auto;display:block}
 .footer-links{display:flex;gap:20px;flex-wrap:wrap}
-.footer-links a{font-size:11px;color:#dce3e3;text-decoration:none}
-.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding-top:20px;color:#9eabad;font-size:11px}
+.footer-links a{font-size:11px;color:#263744;text-decoration:none}
+.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding-top:20px;color:#647078;font-size:11px}
 [dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}
 [dir="rtl"] .eyebrow:before{display:none}
 [dir="rtl"] .hero-grid,[dir="rtl"] .about-grid{direction:rtl}
@@ -239,6 +239,7 @@ img{max-width:100%;display:block}
   </div>
 </div>
 
+<div id="google_translate_element" aria-hidden="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
 <script>
 const translations={
 en:{home:"Home",about:"About",brands:"Brands",business:"Business",contact:"Contact",heroTitle:"EURASIAN HOOPOE MART",heroSubtitle:"Building Business Beyond Borders",heroText:"A multi-purpose business company focused on brands, commerce and global business opportunities.",heroButton:"Discover Our Company",aboutTitle:"About Our Company",aboutText:"Eurasian Hoopoe Mart LLC is a Florida-based limited liability company focused on building brands, developing commerce and exploring opportunities across markets.",establishedLabel:"Established",locationLabel:"Florida, United States",brandsTitle:"Our Brands",zayrayaText:"Our consumer product brand.",businessTitle:"Our Business Areas",area1:"E-commerce",area1Text:"Online retail and marketplace business.",area2:"Brand Development",area2Text:"Building and developing product brands.",area3:"Global Commerce",area3Text:"Exploring international business opportunities.",contactTitle:"Contact Our Team",contactText:"For business inquiries or direct communication, please contact us.",businessEmailLabel:"Business Inquiries",directEmailLabel:"Direct Contact",footerText:"Building Business Beyond Borders"},
@@ -259,7 +260,23 @@ function detectLanguage(){const supported=Object.keys(translations);for(const pr
 function setLanguage(lang){if(!translations[lang])lang="en";document.documentElement.lang=lang==="zh"?"zh-CN":lang==="pt"?"pt-BR":lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-t]").forEach(el=>{const value=translations[lang][el.dataset.t];if(value)el.textContent=value;});selector.value=lang;try{localStorage.setItem("ehm-language",lang)}catch(e){}}
 let saved=null;try{saved=localStorage.getItem("ehm-language")}catch(e){}
 setLanguage(saved&&translations[saved]?saved:detectLanguage());
-selector.addEventListener("change",function(){setLanguage(this.value)});
+function applyGoogleLanguage(lang){
+  const googleCode=lang==="zh"?"zh-CN":lang==="pt"?"pt":lang;
+  const combo=document.querySelector(".goog-te-combo");
+  if(combo){combo.value=googleCode;combo.dispatchEvent(new Event("change"));return true;}
+  return false;
+}
+selector.addEventListener("change",function(){
+  const lang=this.value;
+  setLanguage(lang);
+  let attempts=0;
+  const timer=setInterval(()=>{attempts++;if(applyGoogleLanguage(lang)||attempts>30)clearInterval(timer)},250);
+});
+window.googleTranslateElementInit=function(){
+  new google.translate.TranslateElement({pageLanguage:"en",includedLanguages:"en,bn,zh-CN,hi,de,fr,es,ar,pt,ja,ko,nl",autoDisplay:false}, "google_translate_element");
+  const preferred=selector.value;
+  if(preferred&&preferred!=="en"){let attempts=0;const timer=setInterval(()=>{attempts++;if(applyGoogleLanguage(preferred)||attempts>30)clearInterval(timer)},250);}
+};
 const menuToggle=document.getElementById("menuToggle"),mainNav=document.getElementById("mainNav");
 menuToggle.addEventListener("click",()=>{const open=mainNav.classList.toggle("open");menuToggle.setAttribute("aria-expanded",String(open));menuToggle.setAttribute("aria-label",open?"Close navigation":"Open navigation");menuToggle.textContent=open?"×":"☰";});
 mainNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{mainNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.textContent="☰";}));
@@ -298,6 +315,9 @@ document.getElementById("galleryClose").addEventListener("click",closeZayrayaGal
 })();
 
 document.getElementById("year").textContent=new Date().getFullYear();
+
 </script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+
 </body>
 </html>
