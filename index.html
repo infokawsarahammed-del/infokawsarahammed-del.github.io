@@ -28,8 +28,9 @@ img{max-width:100%;display:block}
 #language{max-width:135px;padding:10px 9px;border:1px solid #b79a68;border-radius:3px;background:transparent;color:#26343a;font:inherit;font-size:12px;cursor:pointer}
 #language option{color:#102631;background:white}
 .menu-toggle{display:none;border:1px solid #b79a68;background:transparent;color:#26343a;padding:9px 12px;border-radius:3px;font-size:20px}
-.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(112deg,#f7f4ed 0%,#eee9df 58%,#e5dfd3 100%);color:#25343a;min-height:640px;display:flex;align-items:center}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.38;background:radial-gradient(ellipse at 78% 35%,rgba(255,255,255,.9),transparent 38%),linear-gradient(135deg,transparent 62%,rgba(184,157,111,.12))}
+.hero-banner{display:block;min-height:0;padding:0;background:#f5f1e9;overflow:hidden}
+.hero-banner-image{display:block;width:100%;height:auto;max-height:760px;object-fit:cover;object-position:center}
+@media(max-width:760px){.hero-banner-image{width:100%;height:auto;max-height:none;object-fit:contain}}
 .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:48px;padding-top:82px;padding-bottom:88px}
 .eyebrow{color:#967344;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
 .eyebrow:before{content:"";width:34px;height:1px;background:#b89a67}
@@ -138,10 +139,7 @@ img{max-width:100%;display:block}
 </div>
 </header>
 <main>
-<section class="hero" id="home"><div class="container hero-grid">
-<div><div class="eyebrow">Eurasian Hoopoe Mart LLC</div><h1>Building Brands.<br><span>Creating Global</span><br>Opportunities.</h1><p class="hero-copy">Eurasian Hoopoe Mart LLC is a brand-led business company focused on developing distinctive brands, advancing commerce and building meaningful connections across international markets.</p><div class="hero-actions"><a class="btn btn-gold" href="#brands">Explore Our Brands <span>↗</span></a><a class="btn btn-outline" href="#about">Discover EHM</a></div></div>
-<div class="hero-art" aria-label="Minimal stone architecture representing considered global business"><div class="art-frame"></div><div class="architecture"><div class="stone-column"></div><div class="stone-pedestal"></div><div class="stone-plinth"></div><div class="arch-caption">A global outlook · EHM</div></div><div class="hero-note">Thoughtfully building what comes next.</div></div>
-</div></section>
+<section class="hero hero-banner" id="home" aria-label="Eurasian Hoopoe Mart global e-commerce and logistics"><img class="hero-banner-image" src="assets/ehm-global-ecommerce-hero.webp" alt="Eurasian Hoopoe Mart LLC — global e-commerce, wholesale, private label, dropshipping and logistics"></section>
 <div class="trust-strip"><div class="container trust-inner"><div class="trust-item"><strong>01</strong> Brand-led thinking</div><div class="trust-item"><strong>02</strong> International outlook</div><div class="trust-item"><strong>03</strong> Long-term development</div></div></div>
 <section class="section" id="about"><div class="container about-grid">
 <div class="about-panel"><span class="panel-label">Who we are</span><blockquote>“A global outlook, grounded in thoughtful business building.”</blockquote><small>Eurasian Hoopoe Mart LLC · Florida, United States</small></div>
