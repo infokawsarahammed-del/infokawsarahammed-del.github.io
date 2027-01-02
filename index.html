@@ -163,20 +163,20 @@ img{max-width:100%;display:block}
 @media(max-width:650px){.cookie-consent{left:12px;right:12px;bottom:12px;align-items:stretch;flex-direction:column;gap:13px;padding:17px 16px;max-height:80vh;overflow:auto}.cookie-consent h2{font-size:18px}.cookie-consent p{font-size:11px}.cookie-consent-actions{display:grid;grid-template-columns:1fr 1fr}.cookie-consent button{padding:12px 8px;font-size:9px}}
 
 
-/* Official EHM trademark logo — same source image in header and footer */
-.logo-link{flex:0 0 220px;align-items:center}
-.logo-link img{width:220px;height:124px;object-fit:contain;object-position:left center}
-.header-inner{min-height:132px}
-.footer-brand{width:300px;height:169px;object-fit:contain;object-position:left center}
-@media(max-width:1050px){.logo-link{flex-basis:200px}.logo-link img{width:200px;height:112px}.header-inner{min-height:120px}}
-@media(max-width:760px){.logo-link{flex:0 1 190px}.logo-link img{width:190px;height:107px}.header-inner{min-height:112px}.footer-brand{width:min(260px,100%);height:auto}}
+
+/* Transparent official logo: show only the emblem, without a rectangular background */
+.logo-link{flex:0 1 250px;min-width:0;display:flex;align-items:center}
+.logo-link img{width:250px;height:132px;object-fit:contain;object-position:left center;background:transparent}
+.footer-brand{width:320px;height:180px;max-width:100%;object-fit:contain;object-position:left center;background:transparent}
+@media(max-width:1050px){.logo-link{flex-basis:220px}.logo-link img{width:220px;height:120px}}
+@media(max-width:760px){.logo-link{flex:0 1 165px}.logo-link img{width:165px;height:94px}.footer-brand{width:min(280px,100%);height:auto}}
 
 </style>
 </head>
 <body>
 <header class="site-header">
 <div class="container header-inner">
-<a class="logo-link" href="#home" aria-label="EHM home"><img src="assets/Eurasian%20Hoopoe%20Luxury%20Emblem.webp" alt="Eurasian Hoopoe Mart LLC official corporate logo"></a>
+<a class="logo-link" href="#home" aria-label="EHM home"><img src="assets/ehm-main-logo-transparent.webp" alt="Eurasian Hoopoe Mart LLC official corporate logo"></a>
 <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
 <nav class="main-nav" id="mainNav" aria-label="Main navigation">
 <a href="#home" data-t="home">Home</a><a href="#about" data-t="about">About</a><a href="#brands" data-t="brands">Brands</a><a href="#zayraya-collection">ZAYRAYA</a><a href="#business" data-t="business">Business</a><a href="#markets">Markets</a><a href="#partnership">Partnership</a><a href="#contact" data-t="contact">Contact</a>
@@ -226,7 +226,7 @@ img{max-width:100%;display:block}
 <section class="section" id="why-ehm"><div class="container"><div class="section-kicker">Our approach</div><h2 class="section-title">Built around thoughtful growth.</h2><div class="why-grid"><div class="why-item"><h3>Brand-led</h3><p>Clear identities and purposeful product experiences.</p></div><div class="why-item"><h3>Customer-minded</h3><p>Attention to usefulness, presentation and service.</p></div><div class="why-item"><h3>Globally aware</h3><p>An international outlook across markets and cultures.</p></div><div class="why-item"><h3>Built for growth</h3><p>A flexible foundation for future brands and commerce.</p></div></div></div></section>
 <section class="section contact-section" id="contact"><div class="container"><div class="section-kicker">Get in touch</div><h2 class="section-title">Let's start a conversation.</h2><p class="section-lead">For business enquiries, partnerships or general questions, contact our team.</p><div class="contact-grid"><div class="contact-card"><span>Business inquiries</span><a href="mailto:info@eurasianhoopoe.com">info@eurasianhoopoe.com</a></div><div class="contact-card"><span>Direct contact</span><a href="mailto:infokawsarahammed@gmail.com">infokawsarahammed@gmail.com</a></div></div></div></section>
 <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="ZAYRAYA product photo gallery"><div class="gallery-dialog"><button class="gallery-close" id="galleryClose" aria-label="Close gallery">×</button><div class="gallery-heading"><div class="section-kicker">ZAYRAYA product gallery</div><h2 id="galleryTitle">40oz Stainless Steel Tumbler</h2><p>Explore product views, features, dimensions and lifestyle photography.</p></div><div class="gallery-layout"><div class="gallery-main"><img id="galleryMainImage" src="" alt="ZAYRAYA product photo"></div><div class="gallery-side"><div class="gallery-thumbs" id="galleryThumbs"></div><div class="gallery-spec"><strong>40oz Stainless Steel Tumbler</strong><br>304 stainless steel · Double-wall vacuum insulated · Matte powder-coated finish</div><div class="gallery-actions"><a class="btn btn-gold" id="galleryAmazon" href="#" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a><a class="btn btn-outline" style="color:var(--navy);border-color:var(--gold)" href="mailto:info@eurasianhoopoe.com?subject=ZAYRAYA%20Supplier%20Enquiry">Supplier Enquiry</a></div></div></div></div></div></main>
-<footer class="site-footer"><div class="container"><div class="footer-top"><img class="footer-brand" src="assets/Eurasian%20Hoopoe%20Luxury%20Emblem.webp" alt="Eurasian Hoopoe Mart LLC official corporate logo"><div class="footer-links"><a href="#about">About</a><a href="#brands">Brands</a><a href="#business">Business</a><a href="#partnership">Partnership</a><a href="#contact">Contact</a></div></div><div class="footer-bottom"><span>Florida, United States</span><span>© <span id="year"></span> Eurasian Hoopoe Mart LLC. All rights reserved.</span></div></div></footer>
+<footer class="site-footer"><div class="container"><div class="footer-top"><img class="footer-brand" src="assets/ehm-main-logo-transparent.webp" alt="Eurasian Hoopoe Mart LLC official corporate logo"><div class="footer-links"><a href="#about">About</a><a href="#brands">Brands</a><a href="#business">Business</a><a href="#partnership">Partnership</a><a href="#contact">Contact</a></div></div><div class="footer-bottom"><span>Florida, United States</span><span>© <span id="year"></span> Eurasian Hoopoe Mart LLC. All rights reserved.</span></div></div></footer>
 
 <div class="cookie-consent" id="cookieConsent" role="dialog" aria-label="Cookie preferences" aria-live="polite" aria-modal="false">
   <div class="cookie-consent-copy">
