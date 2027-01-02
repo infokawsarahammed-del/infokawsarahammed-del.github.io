@@ -8,7 +8,7 @@
 <title>Eurasian Hoopoe Mart LLC | EHM Global</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#102631;--navy2:#183943;--gold:#c5a46d;--gold-light:#e5d2a8;--ivory:#f7f7f4;--ink:#1b2a30;--muted:#64747a;--line:#e5e6e1;--white:#fff;--max:1200px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -170,6 +170,23 @@ img{max-width:100%;display:block}
 .footer-brand{width:320px;height:180px;max-width:100%;object-fit:contain;object-position:left center;background:transparent}
 @media(max-width:1050px){.logo-link{flex-basis:220px}.logo-link img{width:220px;height:120px}}
 @media(max-width:760px){.logo-link{flex:0 1 165px}.logo-link img{width:165px;height:94px}.footer-brand{width:min(280px,100%);height:auto}}
+
+
+/* Bengali typography: use Noto Sans Bengali for readable Unicode text */
+html[lang="bn"],html[lang="bn"] body,
+html[lang="bn"] body button,html[lang="bn"] body input,
+html[lang="bn"] body select,html[lang="bn"] body textarea,
+html[lang="bn"] body option,html[lang="bn"] body p,
+html[lang="bn"] body a,html[lang="bn"] body li,
+html[lang="bn"] body label,html[lang="bn"] body span,
+html[lang="bn"] body blockquote,html[lang="bn"] body h1,
+html[lang="bn"] body h2,html[lang="bn"] body h3,
+html[lang="bn"] body h4,html[lang="bn"] body small{
+  font-family:"Noto Sans Bengali","Noto Sans",sans-serif !important;
+  letter-spacing:normal;
+}
+html[lang="bn"] body p,html[lang="bn"] body li{line-height:1.85}
+html[lang="bn"] body h1,html[lang="bn"] body h2,html[lang="bn"] body h3{line-height:1.45}
 
 </style>
 </head>
